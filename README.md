@@ -1,73 +1,121 @@
-# Welcome to your Lovable project
+Bezaleel Consultants
+Business Registration & Corporate Services
 
-## Project info
+Made by McMarsh – See me on LinkedIn
+Intellectual Property of INNOVATION IMPERIAL
 
-**URL**: https://lovable.dev/projects/715ec3b5-9610-4a18-9b19-290a751b03d3
+Overview
 
-## How can I edit this code?
+This repository houses the frontend for Bezaleel Consultants, a corporate services firm providing company registration, business structuring, accounting, and compliance services across South Africa, Zambia, and Zimbabwe.
 
-There are several ways of editing your application.
+Live Website:
+➡️ https://bezaleel-success-pathway-59.vercel.app/
 
-**Use Lovable**
+Bezaleel Consultants helps entrepreneurs, startups, and foreign investors establish fully compliant businesses in Southern Africa with end-to-end incorporation support — including CIPC registrations, MOI filings, tax compliance, and corporate bank account setup.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/715ec3b5-9610-4a18-9b19-290a751b03d3) and start prompting.
+Features
+🏢 Corporate Services
 
-Changes made via Lovable will be committed automatically to this repo.
+Company registration (Pty Ltd, PLC, INC, NPO, etc.)
 
-**Use your preferred IDE**
+Name reservation and Memorandum of Incorporation (MOI) filing
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Foreign national company registration
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Business structuring and advisory
 
-Follow these steps:
+💼 Accounting & Tax
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Bookkeeping and monthly management accounts
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Financial statements
 
-# Step 3: Install the necessary dependencies.
-npm i
+SARS tax registrations and return filing
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+🏦 Bank Account Assistance
 
-**Edit a file directly in GitHub**
+Corporate bank account opening
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Support for both local and foreign company owners
 
-**Use GitHub Codespaces**
+⚖️ Compliance & Documentation
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+CIPC compliance
 
-## What technologies are used for this project?
+Annual returns
 
-This project is built with:
+Share certificates
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Company amendments
 
-## How can I deploy this project?
+📱 Modern, Responsive Website
 
-Simply open [Lovable](https://lovable.dev/projects/715ec3b5-9610-4a18-9b19-290a751b03d3) and click on Share -> Publish.
+Fast and mobile-optimized
 
-## Can I connect a custom domain to my Lovable project?
+Clear service breakdown
 
-Yes, you can!
+Client-friendly contact and enquiry features
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Technologies Used
+Frontend
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+React.js
+
+HTML5 / CSS3
+
+JavaScript
+
+Backend
+
+Node.js + Express (for form handling and API services)
+
+MongoDB (or compatible database)
+
+Deployment
+
+Vercel (Live hosting)
+
+GitHub Actions for CI/CD automation
+
+Live Deployment:
+➡️ https://bezaleel-success-pathway-59.vercel.app/
+
+Service Process
+
+Document Collection & Due Diligence
+
+Company Name Reservation
+
+CIPC Company Registration
+
+MOI, Notice of Incorporation & Share Certificates
+
+Corporate Bank Account Setup
+
+Tax & Accounting Compliance Support
+
+The full incorporation process typically completes in ~3 days once all documents are submitted.
+
+Target Users
+
+Startups & entrepreneurs
+
+Small to medium-sized businesses
+
+Foreign founders registering a South African company
+
+Businesses expanding to SA, Zambia, or Zimbabwe
+
+Companies needing ongoing accounting & compliance services
+
+Contact
+
+Email: info@bezaleelconsultants.co.za
+
+Phone (South Africa): +27 62 040 6863
+
+Website: https://bezaleel-success-pathway-59.vercel.app/
+
+Instagram: @bezaleelconsultants
+
+Facebook: Bezaleel Consultants
